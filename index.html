@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Portfólio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+
+    body { background: #0f172a; color: #fff; }
+
+    header {
+      background: #1e293b;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 { font-size: 2rem; }
+
+    nav a {
+      margin: 0 10px;
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    section { padding: 40px 20px; max-width: 900px; margin: auto; }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+
+    .card:hover { transform: scale(1.05); }
+
+    button {
+      padding: 10px 15px;
+      border: none;
+      background: #38bdf8;
+      color: #000;
+      cursor: pointer;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1e293b;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Matheus Souza</h1>
+  <p>Desenvolvedor Iniciante</p>
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<section id="sobre">
+  <h2>Sobre Mim</h2>
+  <p>Sou estudante de programação, focado em aprender Python, HTML, CSS e JavaScript. Busco minha primeira oportunidade na área de tecnologia.</p>
+</section>
+
+<section id="projetos">
+  <h2>Projetos</h2>
+  <div class="projects">
+    <div class="card">
+      <h3>Calculadora em Python</h3>
+      <p>Projeto simples que realiza operações matemáticas básicas.</p>
+      <button onclick="alert('Projeto em desenvolvimento')">Ver mais</button>
+    </div>
+
+    <div class="card">
+      <h3>Sistema de Notas</h3>
+      <p>Calcula média de alunos e mostra resultados.</p>
+      <button onclick="alert('Projeto em desenvolvimento')">Ver mais</button>
+    </div>
+
+    <div class="card">
+      <h3>Site HTML</h3>
+      <p>Primeiro site feito com HTML e CSS.</p>
+      <button onclick="alert('Projeto em desenvolvimento')">Ver mais</button>
+    </div>
+  </div>
+</section>
+
+<section id="contato">
+  <h2>Contato</h2>
+  <p>Email: seuemail@email.com</p>
+  <p>GitHub: github.com/seuusuario</p>
+</section>
+
+<footer>
+  <p>© 2026 - Matheus Souza</p>
+</footer>
+
+<script>
+  console.log("Portfólio carregado com sucesso!");
+</script>
+
+</body>
+</html>
